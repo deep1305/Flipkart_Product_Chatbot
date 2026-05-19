@@ -1,0 +1,87 @@
+2026-05-19 18:31:49,342 - INFO - Initializing Hugging Face embeddings...
+2026-05-19 18:31:49,716 - INFO - Connecting to AstraDB Vector Store...
+2026-05-19 18:31:49,716 - INFO - vector store default init, collection 'flipkart_langchain_v1'
+2026-05-19 18:31:53,748 - INFO - No valid keyspace found in environment variable.
+2026-05-19 18:31:53,748 - INFO - Detecting API environment 'prod' from supplied endpoint
+2026-05-19 18:31:54,230 - INFO - createCollection('flipkart_langchain_v1')
+2026-05-19 18:31:56,614 - INFO - HTTP Request: POST https://ebabf2ff-a121-4161-88dd-8232cb567fab-us-east-2.apps.astra.datastax.com/api/json/v1/default_keyspace "HTTP/1.1 200 OK"
+2026-05-19 18:31:56,615 - INFO - finished createCollection('flipkart_langchain_v1')
+2026-05-19 18:31:56,618 - INFO - Loading existing vector store connection.
+2026-05-19 18:31:56,618 - INFO - Initializing RAGAgentBuilder...
+2026-05-19 18:31:56,618 - INFO - Initializing Chat Model: groq:qwen/qwen3-32b
+2026-05-19 18:31:58,254 - INFO - Building RAG Agent...
+2026-05-19 18:31:58,257 - INFO - Creating agent with InMemorySaver checkpointer and SummarizationMiddleware...
+2026-05-19 18:31:58,266 - INFO - RAG Agent compiled successfully.
+2026-05-19 18:31:58,363 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.37:5000
+2026-05-19 18:31:58,363 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-19 18:31:58,503 - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-19 18:32:01,006 - INFO - Initializing Hugging Face embeddings...
+2026-05-19 18:32:01,378 - INFO - Connecting to AstraDB Vector Store...
+2026-05-19 18:32:01,378 - INFO - vector store default init, collection 'flipkart_langchain_v1'
+2026-05-19 18:32:02,285 - INFO - No valid keyspace found in environment variable.
+2026-05-19 18:32:02,285 - INFO - Detecting API environment 'prod' from supplied endpoint
+2026-05-19 18:32:02,421 - INFO - createCollection('flipkart_langchain_v1')
+2026-05-19 18:32:04,664 - INFO - HTTP Request: POST https://ebabf2ff-a121-4161-88dd-8232cb567fab-us-east-2.apps.astra.datastax.com/api/json/v1/default_keyspace "HTTP/1.1 200 OK"
+2026-05-19 18:32:04,664 - INFO - finished createCollection('flipkart_langchain_v1')
+2026-05-19 18:32:04,666 - INFO - Loading existing vector store connection.
+2026-05-19 18:32:04,666 - INFO - Initializing RAGAgentBuilder...
+2026-05-19 18:32:04,666 - INFO - Initializing Chat Model: groq:qwen/qwen3-32b
+2026-05-19 18:32:05,409 - INFO - Building RAG Agent...
+2026-05-19 18:32:05,414 - INFO - Creating agent with InMemorySaver checkpointer and SummarizationMiddleware...
+2026-05-19 18:32:05,429 - INFO - RAG Agent compiled successfully.
+2026-05-19 18:32:05,446 - WARNING -  * Debugger is active!
+2026-05-19 18:32:05,452 - INFO -  * Debugger PIN: 696-532-501
+2026-05-19 18:32:12,899 - INFO - Initializing Hugging Face embeddings...
+2026-05-19 18:32:13,096 - INFO - Connecting to AstraDB Vector Store...
+2026-05-19 18:32:13,096 - INFO - vector store default init, collection 'flipkart_langchain_v1'
+2026-05-19 18:32:13,783 - INFO - No valid keyspace found in environment variable.
+2026-05-19 18:32:13,783 - INFO - Detecting API environment 'prod' from supplied endpoint
+2026-05-19 18:32:13,868 - INFO - createCollection('flipkart_langchain_v1')
+2026-05-19 18:32:16,172 - INFO - HTTP Request: POST https://ebabf2ff-a121-4161-88dd-8232cb567fab-us-east-2.apps.astra.datastax.com/api/json/v1/default_keyspace "HTTP/1.1 200 OK"
+2026-05-19 18:32:16,172 - INFO - finished createCollection('flipkart_langchain_v1')
+2026-05-19 18:32:16,173 - INFO - Loading existing vector store connection.
+2026-05-19 18:32:16,173 - INFO - Initializing RAGAgentBuilder...
+2026-05-19 18:32:16,173 - INFO - Initializing Chat Model: groq:qwen/qwen3-32b
+2026-05-19 18:32:16,660 - INFO - Building RAG Agent...
+2026-05-19 18:32:16,662 - INFO - Creating agent with InMemorySaver checkpointer and SummarizationMiddleware...
+2026-05-19 18:32:16,669 - INFO - RAG Agent compiled successfully.
+2026-05-19 18:32:16,690 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.37:5000
+2026-05-19 18:32:16,690 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-19 18:32:16,702 - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-19 18:32:18,458 - INFO - Initializing Hugging Face embeddings...
+2026-05-19 18:32:18,657 - INFO - Connecting to AstraDB Vector Store...
+2026-05-19 18:32:18,657 - INFO - vector store default init, collection 'flipkart_langchain_v1'
+2026-05-19 18:32:19,397 - INFO - No valid keyspace found in environment variable.
+2026-05-19 18:32:19,397 - INFO - Detecting API environment 'prod' from supplied endpoint
+2026-05-19 18:32:19,483 - INFO - createCollection('flipkart_langchain_v1')
+2026-05-19 18:32:21,702 - INFO - HTTP Request: POST https://ebabf2ff-a121-4161-88dd-8232cb567fab-us-east-2.apps.astra.datastax.com/api/json/v1/default_keyspace "HTTP/1.1 200 OK"
+2026-05-19 18:32:21,703 - INFO - finished createCollection('flipkart_langchain_v1')
+2026-05-19 18:32:21,704 - INFO - Loading existing vector store connection.
+2026-05-19 18:32:21,704 - INFO - Initializing RAGAgentBuilder...
+2026-05-19 18:32:21,704 - INFO - Initializing Chat Model: groq:qwen/qwen3-32b
+2026-05-19 18:32:22,186 - INFO - Building RAG Agent...
+2026-05-19 18:32:22,188 - INFO - Creating agent with InMemorySaver checkpointer and SummarizationMiddleware...
+2026-05-19 18:32:22,194 - INFO - RAG Agent compiled successfully.
+2026-05-19 18:32:22,203 - WARNING -  * Debugger is active!
+2026-05-19 18:32:22,207 - INFO -  * Debugger PIN: 696-532-501
+2026-05-19 18:33:19,910 - INFO - 127.0.0.1 - - [19/May/2026 18:33:19] "GET / HTTP/1.1" 200 -
+2026-05-19 18:33:20,146 - INFO - 127.0.0.1 - - [19/May/2026 18:33:20] "GET /static/style.css HTTP/1.1" 200 -
+2026-05-19 18:33:21,449 - INFO - 127.0.0.1 - - [19/May/2026 18:33:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-19 18:33:24,480 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-19 18:33:24,505 - INFO - 127.0.0.1 - - [19/May/2026 18:33:24] "POST /get HTTP/1.1" 200 -
+2026-05-19 18:34:02,366 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-19 18:34:02,373 - INFO - 127.0.0.1 - - [19/May/2026 18:34:02] "POST /get HTTP/1.1" 200 -
+2026-05-19 18:34:18,089 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-19 18:34:18,100 - INFO - Retrieval tool called with query: 'BOAT headphones'
+2026-05-19 18:34:23,629 - INFO - cursor fetching a page: (empty page state) from flipkart_langchain_v1
+2026-05-19 18:34:23,838 - INFO - HTTP Request: POST https://ebabf2ff-a121-4161-88dd-8232cb567fab-us-east-2.apps.astra.datastax.com/api/json/v1/default_keyspace/flipkart_langchain_v1 "HTTP/1.1 200 OK"
+2026-05-19 18:34:23,840 - INFO - cursor finished fetching a page: (empty page state) from flipkart_langchain_v1
+2026-05-19 18:34:23,840 - INFO - Retrieved 3 document chunks from AstraDB.
+2026-05-19 18:34:24,896 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-19 18:34:24,903 - INFO - 127.0.0.1 - - [19/May/2026 18:34:24] "POST /get HTTP/1.1" 200 -

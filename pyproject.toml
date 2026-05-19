@@ -1,5 +1,5 @@
 [project]
-name = "flipkart-product-recommender-v1-langchain"
+name = "flipkart-chatbot"
 version = "0.1.0"
 readme = "README.md"
 requires-python = ">=3.11"
