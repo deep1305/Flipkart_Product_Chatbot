@@ -18,4 +18,6 @@ dependencies = [
     "python-dotenv==1.2.1",
     "setuptools==80.9.0",
     "streamlit==1.52.2",
+    "langgraph==1.2.0",
+    "langgraph-prebuilt==1.1.0",
 ]
